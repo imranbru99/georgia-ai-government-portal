@@ -1,0 +1,855 @@
+{
+  "name": "Georgia",
+  "slug": "georgia",
+  "iso2": "GE",
+  "accent": "#FF0000",
+  "capital": "Tbilisi",
+  "officialName": "Sakartvelos Respublika",
+  "tagline": "Tbilisi and the mkhare, through Irakli Kobakhidze's government.",
+  "population": "About 3.7 million",
+  "departmentsOnline": 14,
+  "languages": [
+    "Georgian"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Kobakhidze's ministries, including the IDP and health ministry and a separate sport minister.",
+    "Region, municipality and community.",
+    "The reconciliation minister is listed because the office exists."
+  ],
+  "priorityServices": [
+    "internal",
+    "infrastructure",
+    "economy",
+    "foreign",
+    "culture",
+    "finance"
+  ],
+  "nationalFocus": "Keep health inside the IDP, labour and social-protection ministry, where Georgia places it, and schools with education and science.",
+  "geo": {
+    "levels": [
+      "Mkhare or autonomous republic",
+      "Municipality",
+      "Community"
+    ],
+    "regions": [
+      {
+        "name": "Tbilisi",
+        "districts": [
+          {
+            "name": "Tbilisi",
+            "areas": [
+              "Mtatsminda",
+              "Vake",
+              "Saburtalo",
+              "Isani"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Adjara",
+        "districts": [
+          {
+            "name": "Batumi",
+            "areas": [
+              "Batumi",
+              "Khelvachauri"
+            ]
+          },
+          {
+            "name": "Kobuleti",
+            "areas": [
+              "Kobuleti",
+              "Chakvi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Imereti",
+        "districts": [
+          {
+            "name": "Kutaisi",
+            "areas": [
+              "Kutaisi",
+              "Tskaltubo"
+            ]
+          },
+          {
+            "name": "Zestaponi",
+            "areas": [
+              "Zestaponi",
+              "Shorapani"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kakheti",
+        "districts": [
+          {
+            "name": "Telavi",
+            "areas": [
+              "Telavi",
+              "Tsinandali"
+            ]
+          },
+          {
+            "name": "Sighnaghi",
+            "areas": [
+              "Sighnaghi",
+              "Tsnori"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Samegrelo-Zemo Svaneti",
+        "districts": [
+          {
+            "name": "Zugdidi",
+            "areas": [
+              "Zugdidi",
+              "Anaklia"
+            ]
+          },
+          {
+            "name": "Mestia",
+            "areas": [
+              "Mestia",
+              "Becho"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kvemo Kartli",
+        "districts": [
+          {
+            "name": "Rustavi",
+            "areas": [
+              "Rustavi",
+              "Gardabani"
+            ]
+          },
+          {
+            "name": "Marneuli",
+            "areas": [
+              "Marneuli",
+              "Sadakhlo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Samtskhe-Javakheti",
+        "districts": [
+          {
+            "name": "Akhaltsikhe",
+            "areas": [
+              "Akhaltsikhe",
+              "Vale"
+            ]
+          },
+          {
+            "name": "Ninotsminda",
+            "areas": [
+              "Ninotsminda",
+              "Akhalkalaki"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state and the prime minister, leading Georgian Dream's majority, heads the government.",
+  "executive": "President Mikheil Kavelashvili is head of state and Prime Minister Irakli Kobakhidze has led the government since 8 February 2024. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Georgia services for Prime Minister Irakli Kobakhidze: the IDP, labour and health ministry, education and science, and the reconciliation minister, across the regions and Adjara.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Government_of_Georgia_(country)",
+    "https://www.gov.ge/"
+  ],
+  "ministries": [
+    {
+      "slug": "internal",
+      "name": "Ministry of Internal Affairs",
+      "description": "Ministry of Internal Affairs is the desk residents of Sakartvelos Respublika use for National ID, Passport, and Police report. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "National ID",
+          "description": "National ID is a live service of Ministry of Internal Affairs. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Passport",
+          "description": "Passport is a live service of Ministry of Internal Affairs. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is a live service of Ministry of Internal Affairs. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A National ID file was sent back because the name on the form does not match the civil register used by Ministry of Internal Affairs.",
+        "The receipt for Passport is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Police report without travelling twice."
+      ],
+      "documentTips": [
+        "For National ID, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Passport, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National ID",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Internal Affairs. Ask whether National ID is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for National ID with the name and date already held for Passport."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Police report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "name": "Ministry of Infrastructure",
+      "description": "Ministry of Infrastructure is the desk residents of Sakartvelos Respublika use for Road project notice, Driving licence, and Vehicle registration card. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Train",
+      "services": [
+        {
+          "name": "Road project notice",
+          "description": "Road project notice is a live service of Ministry of Infrastructure. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is a live service of Ministry of Infrastructure. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vehicle registration card",
+          "description": "Vehicle registration card is a live service of Ministry of Infrastructure. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Road project notice file was sent back because the name on the form does not match the civil register used by Ministry of Infrastructure.",
+        "The receipt for Driving licence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Vehicle registration card without travelling twice."
+      ],
+      "documentTips": [
+        "For Road project notice, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Driving licence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Road project notice",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Infrastructure. Ask whether Road project notice is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Road project notice with the name and date already held for Driving licence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Vehicle registration card."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "economy",
+      "name": "Ministry of Economy and Sustainable Development",
+      "description": "Ministry of Economy and Sustainable Development is the desk residents of Sakartvelos Respublika use for Business registration, Investment file, and Energy permit. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Business registration",
+          "description": "Business registration is a live service of Ministry of Economy and Sustainable Development. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Investment file",
+          "description": "Investment file is a live service of Ministry of Economy and Sustainable Development. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Energy permit",
+          "description": "Energy permit is a live service of Ministry of Economy and Sustainable Development. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Business registration file was sent back because the name on the form does not match the civil register used by Ministry of Economy and Sustainable Development.",
+        "The receipt for Investment file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Energy permit without travelling twice."
+      ],
+      "documentTips": [
+        "For Business registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Investment file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Business registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Economy and Sustainable Development. Ask whether Business registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Business registration with the name and date already held for Investment file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Energy permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Ministry of Foreign Affairs is the desk residents of Sakartvelos Respublika use for Apostille, Consular registration, and Visa note. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Apostille",
+          "description": "Apostille is a live service of Ministry of Foreign Affairs. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is a live service of Ministry of Foreign Affairs. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Visa note",
+          "description": "Visa note is a live service of Ministry of Foreign Affairs. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Apostille file was sent back because the name on the form does not match the civil register used by Ministry of Foreign Affairs.",
+        "The receipt for Consular registration is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Visa note without travelling twice."
+      ],
+      "documentTips": [
+        "For Apostille, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Consular registration, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Apostille",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Foreign Affairs. Ask whether Apostille is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Apostille with the name and date already held for Consular registration."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Visa note."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Ministry of Culture and Youth",
+      "description": "Ministry of Culture and Youth is the desk residents of Sakartvelos Respublika use for Cultural grant, Heritage listing, and Youth programme. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Cultural grant",
+          "description": "Cultural grant is a live service of Ministry of Culture and Youth. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Heritage listing",
+          "description": "Heritage listing is a live service of Ministry of Culture and Youth. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Youth programme",
+          "description": "Youth programme is a live service of Ministry of Culture and Youth. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Cultural grant file was sent back because the name on the form does not match the civil register used by Ministry of Culture and Youth.",
+        "The receipt for Heritage listing is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Youth programme without travelling twice."
+      ],
+      "documentTips": [
+        "For Cultural grant, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Heritage listing, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cultural grant",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Culture and Youth. Ask whether Cultural grant is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Cultural grant with the name and date already held for Heritage listing."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Youth programme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "description": "Ministry of Finance is the desk residents of Sakartvelos Respublika use for Revenue Service declaration, Tax clearance, and Customs declaration. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Revenue Service declaration",
+          "description": "Revenue Service declaration is a live service of Ministry of Finance. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tax clearance",
+          "description": "Tax clearance is a live service of Ministry of Finance. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is a live service of Ministry of Finance. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Revenue Service declaration file was sent back because the name on the form does not match the civil register used by Ministry of Finance.",
+        "The receipt for Tax clearance is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Customs declaration without travelling twice."
+      ],
+      "documentTips": [
+        "For Revenue Service declaration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Tax clearance, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Revenue Service declaration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Finance. Ask whether Revenue Service declaration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Revenue Service declaration with the name and date already held for Tax clearance."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Customs declaration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of Defence",
+      "description": "Ministry of Defence is the desk residents of Sakartvelos Respublika use for Conscription record, Reserve status, and Veteran file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Conscription record",
+          "description": "Conscription record is a live service of Ministry of Defence. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Reserve status",
+          "description": "Reserve status is a live service of Ministry of Defence. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Veteran file",
+          "description": "Veteran file is a live service of Ministry of Defence. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Conscription record file was sent back because the name on the form does not match the civil register used by Ministry of Defence.",
+        "The receipt for Reserve status is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Veteran file without travelling twice."
+      ],
+      "documentTips": [
+        "For Conscription record, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Reserve status, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Conscription record",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Defence. Ask whether Conscription record is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Conscription record with the name and date already held for Reserve status."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Veteran file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education and Science",
+      "description": "Ministry of Education and Science is the desk residents of Sakartvelos Respublika use for School enrolment, National examination, and Student grant. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "School enrolment",
+          "description": "School enrolment is a live service of Ministry of Education and Science. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "National examination",
+          "description": "National examination is a live service of Ministry of Education and Science. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Student grant",
+          "description": "Student grant is a live service of Ministry of Education and Science. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A School enrolment file was sent back because the name on the form does not match the civil register used by Ministry of Education and Science.",
+        "The receipt for National examination is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Student grant without travelling twice."
+      ],
+      "documentTips": [
+        "For School enrolment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For National examination, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School enrolment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Education and Science. Ask whether School enrolment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for School enrolment with the name and date already held for National examination."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Student grant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "Ministry of Environment Protection and Agriculture",
+      "description": "Ministry of Environment Protection and Agriculture is the desk residents of Sakartvelos Respublika use for Farmer registration, Environmental permit, and Food-safety certificate. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is a live service of Ministry of Environment Protection and Agriculture. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Environmental permit",
+          "description": "Environmental permit is a live service of Ministry of Environment Protection and Agriculture. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Food-safety certificate",
+          "description": "Food-safety certificate is a live service of Ministry of Environment Protection and Agriculture. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Farmer registration file was sent back because the name on the form does not match the civil register used by Ministry of Environment Protection and Agriculture.",
+        "The receipt for Environmental permit is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Food-safety certificate without travelling twice."
+      ],
+      "documentTips": [
+        "For Farmer registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Environmental permit, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Environment Protection and Agriculture. Ask whether Farmer registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Farmer registration with the name and date already held for Environmental permit."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Food-safety certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "description": "Ministry of Justice is the desk residents of Sakartvelos Respublika use for Public Service Hall extract, Criminal-record certificate, and Property extract. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Public Service Hall extract",
+          "description": "Public Service Hall extract is a live service of Ministry of Justice. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Criminal-record certificate",
+          "description": "Criminal-record certificate is a live service of Ministry of Justice. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Property extract",
+          "description": "Property extract is a live service of Ministry of Justice. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Public Service Hall extract file was sent back because the name on the form does not match the civil register used by Ministry of Justice.",
+        "The receipt for Criminal-record certificate is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Property extract without travelling twice."
+      ],
+      "documentTips": [
+        "For Public Service Hall extract, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Criminal-record certificate, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public Service Hall extract",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Justice. Ask whether Public Service Hall extract is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Public Service Hall extract with the name and date already held for Criminal-record certificate."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Property extract."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "health",
+      "name": "Ministry of Internally Displaced Persons, Labour, Health and Social Protection",
+      "description": "Ministry of Internally Displaced Persons, Labour, Health and Social Protection is the desk residents of Sakartvelos Respublika use for Universal health card, IDP status file, and Social package. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Universal health card",
+          "description": "Universal health card is a live service of Ministry of Internally Displaced Persons, Labour, Health and Social Protection. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "IDP status file",
+          "description": "IDP status file is a live service of Ministry of Internally Displaced Persons, Labour, Health and Social Protection. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Social package",
+          "description": "Social package is a live service of Ministry of Internally Displaced Persons, Labour, Health and Social Protection. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Universal health card file was sent back because the name on the form does not match the civil register used by Ministry of Internally Displaced Persons, Labour, Health and Social Protection.",
+        "The receipt for IDP status file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Social package without travelling twice."
+      ],
+      "documentTips": [
+        "For Universal health card, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For IDP status file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Universal health card",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Internally Displaced Persons, Labour, Health and Social Protection. Ask whether Universal health card is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Universal health card with the name and date already held for IDP status file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Social package."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sport",
+      "name": "Ministry of Sport",
+      "description": "Ministry of Sport is the desk residents of Sakartvelos Respublika use for Sports federation file, Athlete stipend, and Facility booking. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Sports federation file",
+          "description": "Sports federation file is a live service of Ministry of Sport. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Athlete stipend",
+          "description": "Athlete stipend is a live service of Ministry of Sport. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Facility booking",
+          "description": "Facility booking is a live service of Ministry of Sport. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Sports federation file file was sent back because the name on the form does not match the civil register used by Ministry of Sport.",
+        "The receipt for Athlete stipend is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Facility booking without travelling twice."
+      ],
+      "documentTips": [
+        "For Sports federation file, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Athlete stipend, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Sports federation file",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Sport. Ask whether Sports federation file is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Sports federation file with the name and date already held for Athlete stipend."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Facility booking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "regional",
+      "name": "Ministry of Regional Development",
+      "description": "Ministry of Regional Development is the desk residents of Sakartvelos Respublika use for Municipal development grant, Regional project, and Infrastructure co-financing. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "Municipal development grant",
+          "description": "Municipal development grant is a live service of Ministry of Regional Development. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Regional project",
+          "description": "Regional project is a live service of Ministry of Regional Development. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Infrastructure co-financing",
+          "description": "Infrastructure co-financing is a live service of Ministry of Regional Development. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Municipal development grant file was sent back because the name on the form does not match the civil register used by Ministry of Regional Development.",
+        "The receipt for Regional project is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Infrastructure co-financing without travelling twice."
+      ],
+      "documentTips": [
+        "For Municipal development grant, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Regional project, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Municipal development grant",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Regional Development. Ask whether Municipal development grant is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Municipal development grant with the name and date already held for Regional project."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Infrastructure co-financing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "reconciliation",
+      "name": "State Ministry for Reconciliation and Civic Equality",
+      "description": "State Ministry for Reconciliation and Civic Equality is the desk residents of Sakartvelos Respublika use for Reconciliation programme, Civic-equality grant, and Engagement strategy file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Reconciliation programme",
+          "description": "Reconciliation programme is a live service of State Ministry for Reconciliation and Civic Equality. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Civic-equality grant",
+          "description": "Civic-equality grant is a live service of State Ministry for Reconciliation and Civic Equality. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Engagement strategy file",
+          "description": "Engagement strategy file is a live service of State Ministry for Reconciliation and Civic Equality. The counter in Sakartvelos Respublika records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Reconciliation programme file was sent back because the name on the form does not match the civil register used by State Ministry for Reconciliation and Civic Equality.",
+        "The receipt for Civic-equality grant is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Engagement strategy file without travelling twice."
+      ],
+      "documentTips": [
+        "For Reconciliation programme, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Civic-equality grant, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Reconciliation programme",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at State Ministry for Reconciliation and Civic Equality. Ask whether Reconciliation programme is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Reconciliation programme with the name and date already held for Civic-equality grant."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Engagement strategy file."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
